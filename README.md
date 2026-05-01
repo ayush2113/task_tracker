@@ -122,21 +122,6 @@ app/
 └── ...
 
 
-## Deployment
 
-This project can be deployed to:
-- Railway
-- Heroku
-- DigitalOcean
-- AWS
-- Any cloud provider that supports Python/PostgreSQL
-
-### Railway Deployment
-
-1. Push code to GitHub
-2. Connect repository to Railway
-3. Add PostgreSQL addon
-4. Set environment variables
-5. Deploy
 
 
